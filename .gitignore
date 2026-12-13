@@ -1,0 +1,6 @@
+/build/
+/scheduler
+/worker
+/client
+.DS_Store
+*.log
